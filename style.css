@@ -114,12 +114,17 @@ body {
     padding: 30px;
     text-align: center;
     border: 1px solid #333;
-    transition: transform 0.3s ease;
+    /* Updated transition to 'all' and added overflow hidden to contain the zooming image */
+    transition: all 0.3s ease;
+    overflow: hidden; 
 }
 
 .card:hover {
-    transform: translateY(-5px);
+    /* Slightly increased the lift and added the scale zoom effect */
+    transform: translateY(-10px) scale(1.02);
     border-color: #e50914;
+    /* Added a subtle red glow to match the border */
+    box-shadow: 0 10px 20px rgba(229, 9, 20, 0.2); 
 }
 
 .card img {
@@ -128,6 +133,12 @@ body {
     object-fit: cover;
     border-radius: 4px;
     margin-bottom: 20px;
+    /* Added smooth transition specifically for the image */
+    transition: transform 0.5s ease; 
+}
+
+.card:hover img {
+    transform: scale(1.1); 
 }
 
 .card h3 {
