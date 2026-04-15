@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Veltrix Athletics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Veltrix Athletics</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="membership.html">Gym Membership</a>
+            <a href="training.html">Personal Training</a>
+            <a href="shop.html">Shop</a>
+        </div>
+    </nav>
+
+    <header class="hero" style="height: 30vh; background-image: url('https://images.unsplash.com/photo-1526506114642-5465d6447ab0?q=80&w=1374');">
+        <div>
+            <h1>Veltrix Store</h1>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Supplements</h2>
+        <div class="grid-3">
+            <div class="card">
+                <img src="./images/whey-protein.webp" alt="Whey Protein">
+                <h3>Premium Whey Protein</h3>
+                <div class="price">₹2,499</div>
+                <p>24g Protein per scoop. Fast absorption for post-workout recovery.</p>
+                <button class="btn" onclick="initiateCheckout('Premium Whey Protein', 2499)">Buy Now</button>
+            </div>
+            <div class="card">
+                <img src="./images/creatine.jpg" alt="Creatine">
+                <h3>Creatine Monohydrate</h3>
+                <div class="price">₹999</div>
+                <p>Pure, unflavored micronized creatine for increased strength and volume.</p>
+                <button class="btn" onclick="initiateCheckout('Creatine Monohydrate', 999)">Buy Now</button>
+            </div>
+            <div class="card">
+                <img src="./images/mass gainer.jpg" alt="Mass Gainer">
+                <h3>Veltrix Mass Gainer</h3>
+                <div class="price">₹3,299</div>
+                <p>High-calorie complex carbs and proteins for extreme bulking phases.</p>
+                <button class="btn" onclick="initiateCheckout('Veltrix Mass Gainer', 3299)">Buy Now</button>
+            </div>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 60px;">Apparel & Gear</h2>
+        <div class="grid-3">
+            <div class="card">
+                <img src="./images/tee.webp" alt="Oversized Tee">
+                <h3>Veltrix Pump Cover</h3>
+                <div class="price">₹899</div>
+                <p>Heavyweight cotton oversized tee. Modern, relaxed fit.</p>
+                <button class="btn" onclick="initiateCheckout('Veltrix Pump Cover', 899)">Buy Now</button>
+            </div>
+            <div class="card">
+                <img src="./images/belt.jpg" alt="Lifting Belt">
+                <h3>Leather Lifting Belt</h3>
+                <div class="price">₹1,499</div>
+                <p>10mm thick lever belt for ultimate core support during heavy lifts.</p>
+                <button class="btn" onclick="initiateCheckout('Leather Lifting Belt', 1499)">Buy Now</button>
+            </div>
+            <div class="card">
+                <img src="./images/grip.jpg" alt="Gym Gloves">
+                <h3>Pro Grip Gloves</h3>
+                <div class="price">₹499</div>
+                <p>Breathable workout gloves with wrist support straps.</p>
+                <button class="btn" onclick="initiateCheckout('Pro Grip Gloves', 499)">Buy Now</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

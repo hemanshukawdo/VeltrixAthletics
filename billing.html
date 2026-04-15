@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Checkout | Veltrix Athletics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadBillingDetails()">
+    <nav class="navbar">
+        <div class="logo">Veltrix Athletics Checkout</div>
+        <div class="nav-links">
+            <a href="index.html" style="color: #e50914;">← Cancel Order & Return Home</a>
+        </div>
+    </nav>
+
+    <div class="container" style="max-width: 700px;">
+        <div class="card" style="text-align: left;">
+            <h2 style="text-transform: uppercase; margin-bottom: 20px; border-bottom: 1px solid #333; padding-bottom: 10px;">Order Summary</h2>
+            
+            <div id="order-summary" style="margin-bottom: 30px; background: #111; padding: 20px; border-radius: 4px;">
+                </div>
+
+            <h2 style="text-transform: uppercase; margin-bottom: 20px;">Billing Information</h2>
+            <form onsubmit="processPayment(event)">
+                <div class="form-group">
+                    <label style="display: block; margin-bottom: 5px; color: #aaa;">Full Name</label>
+                    <input type="text" placeholder="e.g. Hemanshu Kawdo" required>
+                </div>
+                
+                <div class="form-group">
+                    <label style="display: block; margin-bottom: 5px; color: #aaa;">Email Address</label>
+                    <input type="email" placeholder="email@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label style="display: block; margin-bottom: 5px; color: #aaa;">Card Number</label>
+                    <input type="text" placeholder="XXXX-XXXX-XXXX-XXXX" required maxlength="19">
+                </div>
+
+                <div class="grid-2">
+                    <div class="form-group">
+                        <label style="display: block; margin-bottom: 5px; color: #aaa;">Expiry Date</label>
+                        <input type="text" placeholder="MM/YY" required maxlength="5">
+                    </div>
+                    <div class="form-group">
+                        <label style="display: block; margin-bottom: 5px; color: #aaa;">CVV</label>
+                        <input type="text" placeholder="123" required maxlength="3">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn" style="margin-top: 20px; font-size: 1.2rem;">Complete Payment: <span id="total-price"></span></button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

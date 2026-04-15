@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memberships | Veltrix Athletics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Veltrix Athletics</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="membership.html">Gym Membership</a>
+            <a href="training.html">Personal Training</a>
+            <a href="shop.html">Shop</a>
+        </div>
+    </nav>
+
+    <header class="hero" style="height: 40vh; background-image: url('https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=1470');">
+        <div>
+            <h1>Choose Your Plan</h1>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="grid-4">
+            <div class="card">
+                <h3>1 Month</h3>
+                <div class="price">₹1,500</div>
+                <ul>
+                    <li>Full Gym Access</li>
+                    <li>Locker Room Usage</li>
+                    <li>Standard Equipment</li>
+                    <li>No Commitment</li>
+                </ul>
+                <button class="btn" onclick="initiateCheckout('1 Month Membership', 1500)">Join Now</button>
+            </div>
+
+            <div class="card">
+                <h3>3 Months</h3>
+                <div class="price">₹4,000</div>
+                <ul>
+                    <li>Everything in 1 Month</li>
+                    <li>Save ₹500</li>
+                    <li>1 Free PT Session</li>
+                    <li>Posing Room Access</li>
+                </ul>
+                <button class="btn" onclick="initiateCheckout('3 Month Membership', 4000)">Join Now</button>
+            </div>
+
+            <div class="card" style="border-color: #e50914; position: relative;">
+                <div style="background: #e50914; color: white; position: absolute; top: 0; left: 0; width: 100%; padding: 5px; font-weight: bold; border-radius: 8px 8px 0 0;">POPULAR</div>
+                <h3 style="margin-top: 20px;">6 Months</h3>
+                <div class="price">₹7,000</div>
+                <ul>
+                    <li>Everything in 3 Months</li>
+                    <li>Save ₹2,000</li>
+                    <li>Free Veltrix Shaker</li>
+                    <li>Diet Plan Consultation</li>
+                </ul>
+                <button class="btn" onclick="initiateCheckout('6 Month Membership', 7000)">Join Now</button>
+            </div>
+
+            <div class="card">
+                <h3>12 Months</h3>
+                <div class="price">₹12,000</div>
+                <ul>
+                    <li>VIP Gym Access</li>
+                    <li>Save ₹6,000</li>
+                    <li>Free Veltrix T-Shirt</li>
+                    <li>Advanced Transformation Tracking</li>
+                </ul>
+                <button class="btn" onclick="initiateCheckout('12 Month Membership', 12000)">Join Now</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
